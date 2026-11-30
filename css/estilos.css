@@ -1,0 +1,429 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-image: linear-gradient(rgba(16, 42, 67, 0.75), rgba(16, 42, 67, 0.75)), url("../imagenes/fondo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+nav {
+    background-color: rgba(30, 64, 175, 0.85);
+    padding: 16px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+header h1 {
+    font-size: 42px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    color: #cbd5e1;
+    margin-top: 12px;
+}
+
+nav {
+    background-color: #2563eb;
+    padding: 16px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+nav > a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 12px;
+    padding: 8px;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 5px;
+}
+
+nav a:active {
+    background-color: #0f172a;
+    color: #facc15;
+}
+
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border: 1px solid #dbe3ed;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #1e40af;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+    word-spacing: 2px;
+}
+
+h2 + p {
+    font-weight: bold;
+}
+
+h2 ~ p {
+    letter-spacing: 0.3px;
+}
+
+.presentacion {
+    background-color: #dbeafe;
+    border: 2px solid #93c5fd;
+    text-align: center;
+    padding: 45px 30px;
+}
+
+.presentacion h2 {
+    color: #102a43;
+    font-size: 32px;
+}
+
+.presentacion a {
+    color: white;
+    background-color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 15px;
+}
+
+.presentacion a:hover {
+    background-color: #1e40af;
+}
+
+#beneficios ul {
+    background-color: #f8fafc;
+    padding: 25px 40px;
+    border-radius: 8px;
+}
+
+#beneficios li {
+    font-size: 17px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+#beneficios li:first-child {
+    color: green;
+}
+
+#beneficios li:last-child {
+    color: #1e40af;
+}
+
+#beneficios li:nth-child(2) {
+    background-color: #dbeafe;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #102a43;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ===================================
+   CATALOGO DE PRODUCTOS
+=================================== */
+
+.catalogo {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.producto {
+    display: inline-block;
+    vertical-align: top;
+    background-color: #f8fafc;
+    width: 29%;
+    min-width: 250px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+.producto h3 {
+    color: #1e40af;
+    font-size: 21px;
+    text-align: center;
+}
+
+.producto p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.producto:hover {
+    background-color: #dbeafe;
+    border-color: #2563eb;
+}
+
+.galeria {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.galeria img {
+    width: 250px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin: 10px;
+    padding: 5px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    vertical-align: middle;
+}
+
+.galeria img:hover {
+    opacity: 0.75;
+    border-color: #2563eb;
+}
+
+#galeria a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#galeria a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+table {
+    width: 95%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    text-align: center;
+    font-size: 15px;
+}
+
+th {
+   background-color: #17324d;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf2f8;
+}
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #1e40af;
+}
+
+td:last-child {
+    font-weight: bold;
+}
+
+#contacto {
+    background-color: #ffffff;
+    padding: 35px;
+    margin-bottom: 25px;
+}
+
+
+.formulario-contacto {
+    width: 90%;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+
+.formulario-contacto label {
+    display: block;
+    color: #17324d;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: white;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    border: 2px solid #2563eb;
+    background-color: #eff6ff;
+    outline: none;
+}
+
+.formulario-contacto button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    margin: 10px 5px 0 0;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+    background-color: #1e40af;
+}
+
+.formulario-contacto button:active {
+    background-color: #102a43;
+}
+
+.formulario-contacto button[type="reset"] {
+    background-color: #64748b;
+}
+
+.formulario-contacto button[type="reset"]:hover {
+    background-color: #475569;
+}
+
+#consejos {
+    background-color: hsl(214, 95%, 93%);
+    border-width: 2px;
+    border-style: solid;
+    border-color: #93c5fd;
+    border-radius: 12px;
+    padding: 30px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+    height: auto;
+}
+
+#consejos h2 {
+    color: rgb(30, 64, 175);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#consejos p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+}
+
+.imagenes-consejos {
+    margin: 20px auto;
+    padding: 15px;
+}
+
+.imagenes-consejos img {
+    width: 280px;
+    height: 200px;
+    min-width: 150px;
+    max-width: 100%;
+    min-height: 100px;
+    max-height: 300px;
+    object-fit: cover;
+    margin: 10px;
+    padding: 5px;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+}
+
+.imagenes-consejos img:hover {
+    opacity: 0.75;
+    border-color: #102a43;
+}
+
+#consejos a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+#consejos a:hover {
+    background-color: #102a43;
+    text-decoration: underline;
+}
+
